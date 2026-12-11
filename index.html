@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PostAdvisor — La Casa de Jacob</title>
+<meta name="description" content="PostAdvisor, herramienta de gestión de contenido de La Casa de Jacob para un único creador.">
+<style>
+  :root { color-scheme: light dark; --fondo: #fbfaf7; --texto: #1d1d1f; --suave: #55555a; --borde: #d9d6cf; --enlace: #0b5cad; }
+  @media (prefers-color-scheme: dark) { :root { --fondo: #17181a; --texto: #ececec; --suave: #a9a9ae; --borde: #34363a; --enlace: #7ab8ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .5rem; }
+  h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+  p, li { color: var(--texto); }
+  .sub { color: var(--suave); margin-top: 0; }
+  a { color: var(--enlace); text-underline-offset: 2px; }
+  a:focus-visible { outline: 3px solid var(--enlace); outline-offset: 2px; border-radius: 2px; }
+  nav ul { list-style: none; padding: 0; display: grid; gap: .5rem; }
+  nav a { display: block; padding: .9rem 1rem; border: 1px solid var(--borde); border-radius: 10px; text-decoration: none; font-weight: 600; }
+  nav a span { display: block; font-weight: 400; color: var(--suave); font-size: .95rem; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--borde); color: var(--suave); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>PostAdvisor</h1>
+    <p class="sub">Herramienta de gestión de contenido de La Casa de Jacob (uso de un único creador).</p>
+  </header>
+
+  <p>PostAdvisor es una aplicación privada que el creador de La Casa de Jacob usa en su propio ordenador para preparar
+    y publicar sus vídeos cortos. Sirve para revisar un vídeo terminado, elegir el título, la privacidad y los ajustes
+    de interacción, y publicarlo en su propia cuenta de TikTok cuando él lo confirma.</p>
+  <p>No es un servicio abierto al público: no hay registro de usuarios ni cuentas de terceros. Solo la usa el
+    titular de la cuenta en la que se publica.</p>
+
+  <nav aria-label="Documentos legales">
+    <h2>Documentos</h2>
+    <ul>
+      <li><a href="privacidad.html">Política de privacidad <span>Qué datos se tratan, dónde se guardan y cómo borrarlos.</span></a></li>
+      <li><a href="terminos.html">Términos de uso <span>Condiciones para usar PostAdvisor.</span></a></li>
+    </ul>
+  </nav>
+
+  <footer>
+    <p>Contacto: <a href="mailto:lacasadejacob7@gmail.com">lacasadejacob7@gmail.com</a></p>
+  </footer>
+</main>
+</body>
+</html>
